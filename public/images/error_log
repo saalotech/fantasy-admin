@@ -1,0 +1,177 @@
+[24-Jan-2018 10:50:52 UTC] TimThumb Debug line 1138 [0.000095 : 0.000000]: Starting new request from 182.64.32.244 to //select2winbackend//images//s_img_new.php?image=http:\/\/demoimg.com\/select2winbackend\/images\/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:50:52 UTC] TimThumb Debug line 1138 [0.000312 : 0.000209]: Doc root is: /home/wwwdemoimg/public_html
+[24-Jan-2018 10:50:52 UTC] TimThumb Debug line 1138 [0.000482 : 0.000164]: Salt is: 1516790751-3941810
+[24-Jan-2018 10:50:52 UTC] TimThumb Debug line 1138 [0.000877 : 0.000394]: cleanCache() called
+[24-Jan-2018 10:50:52 UTC] TimThumb Debug line 1138 [0.001028 : 0.000147]: File tracking last clean doesn't exist. Creating /home/wwwdemoimg/public_html/select2winbackend/images/imagecache/timthumb_cacheLastCleanTime.touch
+[24-Jan-2018 10:50:52 UTC] TimThumb Debug line 1138 [0.001307 : 0.000277]: Is a request for an internal file: http:\/\/demoimg.com\/select2winbackend\/images\/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:50:52 UTC] TimThumb Debug line 1138 [0.001666 : 0.000356]: Trying file as: /home/wwwdemoimg/public_html/http:\/\/demoimg.com\/select2winbackend\/images\/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:50:52 UTC] TimThumb Debug line 1138 [0.001798 : 0.000127]: Trying file as: /home/wwwdemoimg/public_html/select2winbackend/http:\/\/demoimg.com\/select2winbackend\/images\/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:50:52 UTC] TimThumb Debug line 1138 [0.001946 : 0.000145]: Trying file as: /home/wwwdemoimg/public_html/select2winbackend/images/http:\/\/demoimg.com\/select2winbackend\/images\/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:50:52 UTC] TimThumb Debug line 1138 [0.002117 : 0.000163]: Trying file as: /home/wwwdemoimg/public_html/select2winbackend/images/s_img_new.php/http:\/\/demoimg.com\/select2winbackend\/images\/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:50:52 UTC] TimThumb Debug line 1138 [0.002364 : 0.000244]: Could not find the local image: 
+[24-Jan-2018 10:50:52 UTC] TimThumb Debug line 1138 [0.002400 : 0.000033]: Adding error message: Could not find the internal image you specified.
+[24-Jan-2018 10:51:24 UTC] TimThumb Debug line 1138 [0.000118 : 0.000000]: Starting new request from 182.64.32.244 to //select2winbackend//images//s_img_new.php?image=http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg&width=100&height=100&zc=1
+[24-Jan-2018 10:51:24 UTC] TimThumb Debug line 1138 [0.000306 : 0.000179]: Doc root is: /home/wwwdemoimg/public_html
+[24-Jan-2018 10:51:24 UTC] TimThumb Debug line 1138 [0.000505 : 0.000193]: Salt is: 1516790751-3941810
+[24-Jan-2018 10:51:24 UTC] TimThumb Debug line 1138 [0.000716 : 0.000206]: cleanCache() called
+[24-Jan-2018 10:51:24 UTC] TimThumb Debug line 1138 [0.000930 : 0.000210]: Cache was cleaned less than 86400 seconds ago so no cleaning needed.
+[24-Jan-2018 10:51:24 UTC] TimThumb Debug line 1138 [0.001169 : 0.000235]: Is a request for an internal file: http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:51:24 UTC] TimThumb Debug line 1138 [0.001512 : 0.000339]: Trying file as: /home/wwwdemoimg/public_html/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:51:24 UTC] TimThumb Debug line 1138 [0.001637 : 0.000120]: Trying file as: /home/wwwdemoimg/public_html/select2winbackend/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:51:24 UTC] TimThumb Debug line 1138 [0.001768 : 0.000127]: Trying file as: /home/wwwdemoimg/public_html/select2winbackend/images/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:51:24 UTC] TimThumb Debug line 1138 [0.001911 : 0.000138]: Trying file as: /home/wwwdemoimg/public_html/select2winbackend/images/s_img_new.php/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:51:24 UTC] TimThumb Debug line 1138 [0.002122 : 0.000208]: Could not find the local image: 
+[24-Jan-2018 10:51:24 UTC] TimThumb Debug line 1138 [0.002168 : 0.000041]: Adding error message: Could not find the internal image you specified.
+[24-Jan-2018 10:52:07 UTC] TimThumb Debug line 1138 [0.000125 : 0.000000]: Starting new request from 182.64.32.244 to //select2winbackend//images//s_img_new.php?image=http:\/\/demoimg.com\/select2winbackend\/uploads\/sekect2win-user-496612.jpg&width=100&height=100&zc=1
+[24-Jan-2018 10:52:07 UTC] TimThumb Debug line 1138 [0.000323 : 0.000180]: Doc root is: /home/wwwdemoimg/public_html
+[24-Jan-2018 10:52:07 UTC] TimThumb Debug line 1138 [0.000540 : 0.000211]: Salt is: 1516790751-3941810
+[24-Jan-2018 10:52:07 UTC] TimThumb Debug line 1138 [0.000745 : 0.000200]: cleanCache() called
+[24-Jan-2018 10:52:07 UTC] TimThumb Debug line 1138 [0.000948 : 0.000201]: Cache was cleaned less than 86400 seconds ago so no cleaning needed.
+[24-Jan-2018 10:52:07 UTC] TimThumb Debug line 1138 [0.001206 : 0.000256]: Is a request for an internal file: http:\/\/demoimg.com\/select2winbackend\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:52:07 UTC] TimThumb Debug line 1138 [0.001545 : 0.000334]: Trying file as: /home/wwwdemoimg/public_html/http:\/\/demoimg.com\/select2winbackend\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:52:07 UTC] TimThumb Debug line 1138 [0.001665 : 0.000116]: Trying file as: /home/wwwdemoimg/public_html/select2winbackend/http:\/\/demoimg.com\/select2winbackend\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:52:07 UTC] TimThumb Debug line 1138 [0.001794 : 0.000124]: Trying file as: /home/wwwdemoimg/public_html/select2winbackend/images/http:\/\/demoimg.com\/select2winbackend\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:52:07 UTC] TimThumb Debug line 1138 [0.001930 : 0.000132]: Trying file as: /home/wwwdemoimg/public_html/select2winbackend/images/s_img_new.php/http:\/\/demoimg.com\/select2winbackend\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:52:07 UTC] TimThumb Debug line 1138 [0.002123 : 0.000189]: Could not find the local image: 
+[24-Jan-2018 10:52:07 UTC] TimThumb Debug line 1138 [0.002181 : 0.000054]: Adding error message: Could not find the internal image you specified.
+[24-Jan-2018 10:52:34 UTC] TimThumb Debug line 1138 [0.000119 : 0.000000]: Starting new request from 182.64.32.244 to //select2winbackend//images//s_img_new.php?image=http:\/\/demoimg.com\/select2winbackend\/images\/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:52:34 UTC] TimThumb Debug line 1138 [0.000299 : 0.000171]: Doc root is: /home/wwwdemoimg/public_html
+[24-Jan-2018 10:52:34 UTC] TimThumb Debug line 1138 [0.000519 : 0.000213]: Salt is: 1516790751-3941810
+[24-Jan-2018 10:52:34 UTC] TimThumb Debug line 1138 [0.000759 : 0.000235]: cleanCache() called
+[24-Jan-2018 10:52:34 UTC] TimThumb Debug line 1138 [0.001002 : 0.000240]: Cache was cleaned less than 86400 seconds ago so no cleaning needed.
+[24-Jan-2018 10:52:34 UTC] TimThumb Debug line 1138 [0.001240 : 0.000234]: Is a request for an internal file: http:\/\/demoimg.com\/select2winbackend\/images\/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:52:34 UTC] TimThumb Debug line 1138 [0.001661 : 0.000418]: Trying file as: /home/wwwdemoimg/public_html/http:\/\/demoimg.com\/select2winbackend\/images\/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:52:34 UTC] TimThumb Debug line 1138 [0.001842 : 0.000175]: Trying file as: /home/wwwdemoimg/public_html/select2winbackend/http:\/\/demoimg.com\/select2winbackend\/images\/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:52:34 UTC] TimThumb Debug line 1138 [0.002032 : 0.000187]: Trying file as: /home/wwwdemoimg/public_html/select2winbackend/images/http:\/\/demoimg.com\/select2winbackend\/images\/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:52:34 UTC] TimThumb Debug line 1138 [0.002249 : 0.000214]: Trying file as: /home/wwwdemoimg/public_html/select2winbackend/images/s_img_new.php/http:\/\/demoimg.com\/select2winbackend\/images\/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:52:34 UTC] TimThumb Debug line 1138 [0.002555 : 0.000303]: Could not find the local image: 
+[24-Jan-2018 10:52:34 UTC] TimThumb Debug line 1138 [0.002602 : 0.000043]: Adding error message: Could not find the internal image you specified.
+[24-Jan-2018 10:53:02 UTC] TimThumb Debug line 1138 [0.000110 : 0.000000]: Starting new request from 182.64.32.244 to //select2winbackend//images//s_img_new.php?image=http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg&width=100&height=100&zc=1
+[24-Jan-2018 10:53:02 UTC] TimThumb Debug line 1138 [0.000282 : 0.000165]: Doc root is: /home/wwwdemoimg/public_html
+[24-Jan-2018 10:53:02 UTC] TimThumb Debug line 1138 [0.000519 : 0.000230]: Salt is: 1516790751-3941810
+[24-Jan-2018 10:53:02 UTC] TimThumb Debug line 1138 [0.000752 : 0.000231]: cleanCache() called
+[24-Jan-2018 10:53:02 UTC] TimThumb Debug line 1138 [0.000983 : 0.000227]: Cache was cleaned less than 86400 seconds ago so no cleaning needed.
+[24-Jan-2018 10:53:02 UTC] TimThumb Debug line 1138 [0.001199 : 0.000214]: Is a request for an internal file: http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:53:02 UTC] TimThumb Debug line 1138 [0.001520 : 0.000318]: Trying file as: /home/wwwdemoimg/public_html/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:53:02 UTC] TimThumb Debug line 1138 [0.001666 : 0.000142]: Trying file as: /home/wwwdemoimg/public_html/select2winbackend/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:53:02 UTC] TimThumb Debug line 1138 [0.001824 : 0.000154]: Trying file as: /home/wwwdemoimg/public_html/select2winbackend/images/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:53:02 UTC] TimThumb Debug line 1138 [0.001987 : 0.000161]: Trying file as: /home/wwwdemoimg/public_html/select2winbackend/images/s_img_new.php/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:53:02 UTC] TimThumb Debug line 1138 [0.002230 : 0.000239]: Could not find the local image: 
+[24-Jan-2018 10:53:02 UTC] TimThumb Debug line 1138 [0.002275 : 0.000041]: Adding error message: Could not find the internal image you specified.
+[24-Jan-2018 10:54:59 UTC] TimThumb Debug line 1138 [0.000121 : 0.000000]: Starting new request from 182.64.32.244 to //select2winbackend//images//s_img_new.php?image=http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg&width=100&height=100&zc=1
+[24-Jan-2018 10:54:59 UTC] TimThumb Debug line 1138 [0.000311 : 0.000178]: Doc root is: /home/wwwdemoimg/public_html
+[24-Jan-2018 10:54:59 UTC] TimThumb Debug line 1138 [0.000519 : 0.000203]: Salt is: 1516790751-3941810
+[24-Jan-2018 10:54:59 UTC] TimThumb Debug line 1138 [0.000758 : 0.000234]: cleanCache() called
+[24-Jan-2018 10:54:59 UTC] TimThumb Debug line 1138 [0.000985 : 0.000223]: Cache was cleaned less than 86400 seconds ago so no cleaning needed.
+[24-Jan-2018 10:54:59 UTC] TimThumb Debug line 1138 [0.001225 : 0.000236]: Is a request for an internal file: http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:54:59 UTC] TimThumb Debug line 1138 [0.001548 : 0.000320]: Trying file as: /home/wwwdemoimg/public_html/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:54:59 UTC] TimThumb Debug line 1138 [0.001695 : 0.000141]: Trying file as: /home/wwwdemoimg/public_html/select2winbackend/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:54:59 UTC] TimThumb Debug line 1138 [0.001833 : 0.000134]: Trying file as: /home/wwwdemoimg/public_html/select2winbackend/images/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:54:59 UTC] TimThumb Debug line 1138 [0.001991 : 0.000156]: Trying file as: /home/wwwdemoimg/public_html/select2winbackend/images/s_img_new.php/http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg
+[24-Jan-2018 10:54:59 UTC] TimThumb Debug line 1138 [0.002188 : 0.000194]: Could not find the local image: 
+[24-Jan-2018 10:54:59 UTC] TimThumb Debug line 1138 [0.002237 : 0.000045]: Adding error message: Could not find the internal image you specified.
+[24-Jan-2018 11:00:43 UTC] TimThumb Debug line 1138 [0.000111 : 0.000000]: Starting new request from 182.64.32.244 to //select2winbackend//images//s_img_new.php?image=http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg&width=100&height=100&zc=1
+[24-Jan-2018 11:00:43 UTC] TimThumb Debug line 1138 [0.000280 : 0.000164]: Doc root is: /home/wwwdemoimg/public_html
+[24-Jan-2018 11:00:43 UTC] TimThumb Debug line 1138 [0.000515 : 0.000229]: Salt is: 1516790751-3941810
+[24-Jan-2018 11:00:43 UTC] TimThumb Debug line 1138 [0.000743 : 0.000223]: cleanCache() called
+[24-Jan-2018 11:00:43 UTC] TimThumb Debug line 1138 [0.000947 : 0.000203]: Cache was cleaned less than 86400 seconds ago so no cleaning needed.
+[24-Jan-2018 11:00:43 UTC] TimThumb Debug line 1138 [0.001232 : 0.000283]: Trying server cache
+[24-Jan-2018 11:00:43 UTC] TimThumb Debug line 1138 [0.001288 : 0.000047]: Got request for internal image. Starting serveInternalImage()
+[24-Jan-2018 11:00:43 UTC] TimThumb Debug line 1138 [0.001334 : 0.000043]: Local image path is 
+[24-Jan-2018 11:00:43 UTC] TimThumb Debug line 1138 [0.001377 : 0.000041]: Adding error message: There is a problem in the timthumb code. Message: Please report this error at <a href='http://code.google.com/p/timthumb/issues/list'>timthumb's bug tracking page</a>: localImage not set after verifying it earlier in the code.
+[24-Jan-2018 11:00:43 UTC] TimThumb Debug line 1138 [0.000197 : 0.000000]: Starting new request from 182.64.32.244 to /select2winbackend/images/s_img_new.php?image=http://demoimg.com/select2winbackend//uploads/sekect2win-user-496612.jpg&width=100&height=100&zc=1
+[24-Jan-2018 11:00:43 UTC] TimThumb Debug line 1138 [0.000360 : 0.000155]: Doc root is: /home/wwwdemoimg/public_html
+[24-Jan-2018 11:00:43 UTC] TimThumb Debug line 1138 [0.000539 : 0.000174]: Salt is: 1516790751-3941810
+[24-Jan-2018 11:00:43 UTC] TimThumb Debug line 1138 [0.000727 : 0.000186]: cleanCache() called
+[24-Jan-2018 11:00:43 UTC] TimThumb Debug line 1138 [0.000925 : 0.000193]: Cache was cleaned less than 86400 seconds ago so no cleaning needed.
+[24-Jan-2018 11:00:43 UTC] TimThumb Debug line 1138 [0.001209 : 0.000283]: Trying server cache
+[24-Jan-2018 11:00:43 UTC] TimThumb Debug line 1138 [0.001267 : 0.000053]: Got request for internal image. Starting serveInternalImage()
+[24-Jan-2018 11:00:43 UTC] TimThumb Debug line 1138 [0.001307 : 0.000036]: Local image path is 
+[24-Jan-2018 11:00:43 UTC] TimThumb Debug line 1138 [0.001353 : 0.000043]: Adding error message: There is a problem in the timthumb code. Message: Please report this error at <a href='http://code.google.com/p/timthumb/issues/list'>timthumb's bug tracking page</a>: localImage not set after verifying it earlier in the code.
+[24-Jan-2018 11:00:47 UTC] TimThumb Debug line 1138 [0.000056 : 0.000000]: Starting new request from 182.64.32.244 to //select2winbackend//images//s_img_new.php?image=http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg&width=100&height=100&zc=1
+[24-Jan-2018 11:00:47 UTC] TimThumb Debug line 1138 [0.000188 : 0.000125]: Doc root is: /home/wwwdemoimg/public_html
+[24-Jan-2018 11:00:47 UTC] TimThumb Debug line 1138 [0.000361 : 0.000168]: Salt is: 1516790751-3941810
+[24-Jan-2018 11:00:47 UTC] TimThumb Debug line 1138 [0.000548 : 0.000181]: cleanCache() called
+[24-Jan-2018 11:00:47 UTC] TimThumb Debug line 1138 [0.000734 : 0.000184]: Cache was cleaned less than 86400 seconds ago so no cleaning needed.
+[24-Jan-2018 11:00:47 UTC] TimThumb Debug line 1138 [0.000901 : 0.000164]: Trying server cache
+[24-Jan-2018 11:00:47 UTC] TimThumb Debug line 1138 [0.000953 : 0.000046]: Got request for internal image. Starting serveInternalImage()
+[24-Jan-2018 11:00:47 UTC] TimThumb Debug line 1138 [0.000995 : 0.000040]: Local image path is 
+[24-Jan-2018 11:00:47 UTC] TimThumb Debug line 1138 [0.001038 : 0.000040]: Adding error message: There is a problem in the timthumb code. Message: Please report this error at <a href='http://code.google.com/p/timthumb/issues/list'>timthumb's bug tracking page</a>: localImage not set after verifying it earlier in the code.
+[24-Jan-2018 11:00:48 UTC] TimThumb Debug line 1138 [0.000127 : 0.000000]: Starting new request from 182.64.32.244 to /select2winbackend/images/s_img_new.php?image=http://demoimg.com/select2winbackend//uploads/sekect2win-user-496612.jpg&width=100&height=100&zc=1
+[24-Jan-2018 11:00:48 UTC] TimThumb Debug line 1138 [0.000310 : 0.000172]: Doc root is: /home/wwwdemoimg/public_html
+[24-Jan-2018 11:00:48 UTC] TimThumb Debug line 1138 [0.000513 : 0.000197]: Salt is: 1516790751-3941810
+[24-Jan-2018 11:00:48 UTC] TimThumb Debug line 1138 [0.000711 : 0.000194]: cleanCache() called
+[24-Jan-2018 11:00:48 UTC] TimThumb Debug line 1138 [0.000918 : 0.000204]: Cache was cleaned less than 86400 seconds ago so no cleaning needed.
+[24-Jan-2018 11:00:48 UTC] TimThumb Debug line 1138 [0.001221 : 0.000300]: Trying server cache
+[24-Jan-2018 11:00:48 UTC] TimThumb Debug line 1138 [0.001284 : 0.000058]: Got request for internal image. Starting serveInternalImage()
+[24-Jan-2018 11:00:48 UTC] TimThumb Debug line 1138 [0.001334 : 0.000045]: Local image path is 
+[24-Jan-2018 11:00:48 UTC] TimThumb Debug line 1138 [0.001379 : 0.000042]: Adding error message: There is a problem in the timthumb code. Message: Please report this error at <a href='http://code.google.com/p/timthumb/issues/list'>timthumb's bug tracking page</a>: localImage not set after verifying it earlier in the code.
+[24-Jan-2018 11:02:03 UTC] TimThumb Debug line 1144 [0.000114 : 0.000000]: Starting new request from 182.64.32.244 to //select2winbackend//images//s_img_new.php?image=http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg&width=100&height=100&zc=1
+[24-Jan-2018 11:02:03 UTC] TimThumb Debug line 1144 [0.000313 : 0.000188]: Doc root is: /home/wwwdemoimg/public_html
+[24-Jan-2018 11:02:03 UTC] TimThumb Debug line 1144 [0.000561 : 0.000242]: Salt is: 1516791707-4343970
+[24-Jan-2018 11:02:03 UTC] TimThumb Debug line 1144 [0.000828 : 0.000261]: cleanCache() called
+[24-Jan-2018 11:02:03 UTC] TimThumb Debug line 1144 [0.001095 : 0.000263]: Cache was cleaned less than 86400 seconds ago so no cleaning needed.
+[24-Jan-2018 11:02:03 UTC] TimThumb Debug line 1144 [0.001425 : 0.000327]: Trying server cache
+[24-Jan-2018 11:02:03 UTC] TimThumb Debug line 1144 [0.001500 : 0.000069]: Got request for internal image. Starting serveInternalImage()
+[24-Jan-2018 11:02:03 UTC] TimThumb Debug line 1144 [0.001559 : 0.000055]: Local image path is 
+[24-Jan-2018 11:02:03 UTC] TimThumb Debug line 1144 [0.001612 : 0.000050]: Adding error message: There is a problem in the timthumb code. Message: Please report this error at <a href='http://code.google.com/p/timthumb/issues/list'>timthumb's bug tracking page</a>: localImage not set after verifying it earlier in the code.
+[24-Jan-2018 11:02:03 UTC] TimThumb Debug line 1144 [0.000069 : 0.000000]: Starting new request from 182.64.32.244 to /select2winbackend/images/s_img_new.php?image=http://demoimg.com/select2winbackend//uploads/sekect2win-user-496612.jpg&width=100&height=100&zc=1
+[24-Jan-2018 11:02:03 UTC] TimThumb Debug line 1144 [0.000212 : 0.000131]: Doc root is: /home/wwwdemoimg/public_html
+[24-Jan-2018 11:02:03 UTC] TimThumb Debug line 1144 [0.000424 : 0.000206]: Salt is: 1516791707-4343970
+[24-Jan-2018 11:02:03 UTC] TimThumb Debug line 1144 [0.000644 : 0.000214]: cleanCache() called
+[24-Jan-2018 11:02:03 UTC] TimThumb Debug line 1144 [0.000873 : 0.000226]: Cache was cleaned less than 86400 seconds ago so no cleaning needed.
+[24-Jan-2018 11:02:03 UTC] TimThumb Debug line 1144 [0.001204 : 0.000328]: Trying server cache
+[24-Jan-2018 11:02:03 UTC] TimThumb Debug line 1144 [0.001267 : 0.000057]: Got request for internal image. Starting serveInternalImage()
+[24-Jan-2018 11:02:03 UTC] TimThumb Debug line 1144 [0.001316 : 0.000044]: Local image path is 
+[24-Jan-2018 11:02:03 UTC] TimThumb Debug line 1144 [0.001367 : 0.000048]: Adding error message: There is a problem in the timthumb code. Message: Please report this error at <a href='http://code.google.com/p/timthumb/issues/list'>timthumb's bug tracking page</a>: localImage not set after verifying it earlier in the code.
+[24-Jan-2018 11:20:28 UTC] TimThumb Debug line 1144 [0.004802 : 0.000000]: Starting new request from 182.64.32.244 to //select2winbackend//images//s_img_new.php?image=http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg&width=100&height=100&zc=1
+[24-Jan-2018 11:20:28 UTC] TimThumb Debug line 1144 [0.005002 : 0.000174]: Doc root is: /home/wwwdemoimg/public_html
+[24-Jan-2018 11:20:28 UTC] TimThumb Debug line 1144 [0.005179 : 0.000170]: Salt is: 1516791707-4343970
+[24-Jan-2018 11:20:28 UTC] TimThumb Debug line 1144 [0.012388 : 0.007212]: cleanCache() called
+[24-Jan-2018 11:20:28 UTC] TimThumb Debug line 1144 [0.012626 : 0.000230]: Cache was cleaned less than 86400 seconds ago so no cleaning needed.
+[24-Jan-2018 11:20:28 UTC] TimThumb Debug line 1144 [0.013014 : 0.000384]: Trying server cache
+[24-Jan-2018 11:20:28 UTC] TimThumb Debug line 1144 [0.013076 : 0.000057]: Got request for internal image. Starting serveInternalImage()
+[24-Jan-2018 11:20:28 UTC] TimThumb Debug line 1144 [0.013133 : 0.000052]: Local image path is 
+[24-Jan-2018 11:20:28 UTC] TimThumb Debug line 1144 [0.013183 : 0.000048]: Adding error message: There is a problem in the timthumb code. Message: Please report this error at <a href='http://code.google.com/p/timthumb/issues/list'>timthumb's bug tracking page</a>: localImage not set after verifying it earlier in the code.
+[24-Jan-2018 11:20:28 UTC] TimThumb Debug line 1144 [0.000102 : 0.000000]: Starting new request from 138.197.202.197 to //select2winbackend//images//s_img_new.php
+[24-Jan-2018 11:20:28 UTC] TimThumb Debug line 1144 [0.000263 : 0.000154]: Doc root is: /home/wwwdemoimg/public_html
+[24-Jan-2018 11:20:28 UTC] TimThumb Debug line 1144 [0.000448 : 0.000179]: Salt is: 1516791707-4343970
+[24-Jan-2018 11:20:28 UTC] TimThumb Debug line 1144 [0.000653 : 0.000200]: cleanCache() called
+[24-Jan-2018 11:20:28 UTC] TimThumb Debug line 1144 [0.000861 : 0.000205]: Cache was cleaned less than 86400 seconds ago so no cleaning needed.
+[24-Jan-2018 11:20:28 UTC] TimThumb Debug line 1144 [0.001037 : 0.000173]: Adding error message: No image specified
+[24-Jan-2018 11:24:45 UTC] TimThumb Debug line 1144 [0.004990 : 0.000000]: Starting new request from 182.64.32.244 to //select2winbackend//images//s_img_new.php?image=http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg&width=100&height=100&zc=1
+[24-Jan-2018 11:24:45 UTC] TimThumb Debug line 1144 [0.005213 : 0.000192]: Doc root is: /home/wwwdemoimg/public_html
+[24-Jan-2018 11:24:45 UTC] TimThumb Debug line 1144 [0.005418 : 0.000201]: Salt is: 1516791707-4343970
+[24-Jan-2018 11:24:45 UTC] TimThumb Debug line 1144 [0.005648 : 0.000227]: cleanCache() called
+[24-Jan-2018 11:24:45 UTC] TimThumb Debug line 1144 [0.005925 : 0.000274]: Cache was cleaned less than 86400 seconds ago so no cleaning needed.
+[24-Jan-2018 11:24:45 UTC] TimThumb Debug line 1144 [0.006265 : 0.000338]: Trying server cache
+[24-Jan-2018 11:24:45 UTC] TimThumb Debug line 1144 [0.006321 : 0.000050]: Got request for internal image. Starting serveInternalImage()
+[24-Jan-2018 11:24:45 UTC] TimThumb Debug line 1144 [0.006368 : 0.000045]: Local image path is 
+[24-Jan-2018 11:24:45 UTC] TimThumb Debug line 1144 [0.006414 : 0.000044]: Adding error message: There is a problem in the timthumb code. Message: Please report this error at <a href='http://code.google.com/p/timthumb/issues/list'>timthumb's bug tracking page</a>: localImage not set after verifying it earlier in the code.
+[24-Jan-2018 11:27:48 UTC] TimThumb Debug line 1144 [0.000098 : 0.000000]: Starting new request from 182.64.32.244 to //select2winbackend//images//s_img_new.php?image=http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg&width=100&height=100&zc=1
+[24-Jan-2018 11:27:48 UTC] TimThumb Debug line 1144 [0.000284 : 0.000177]: Doc root is: /home/wwwdemoimg/public_html
+[24-Jan-2018 11:27:48 UTC] TimThumb Debug line 1144 [0.000488 : 0.000197]: Salt is: 1516791707-4343970
+[24-Jan-2018 11:27:48 UTC] TimThumb Debug line 1144 [0.000747 : 0.000256]: cleanCache() called
+[24-Jan-2018 11:27:48 UTC] TimThumb Debug line 1144 [0.000980 : 0.000228]: Cache was cleaned less than 86400 seconds ago so no cleaning needed.
+[24-Jan-2018 11:27:48 UTC] TimThumb Debug line 1144 [0.001287 : 0.000304]: Trying server cache
+[24-Jan-2018 11:27:48 UTC] TimThumb Debug line 1144 [0.001349 : 0.000056]: Got request for internal image. Starting serveInternalImage()
+[24-Jan-2018 11:27:48 UTC] TimThumb Debug line 1144 [0.001396 : 0.000044]: Local image path is 
+[24-Jan-2018 11:27:48 UTC] TimThumb Debug line 1144 [0.001445 : 0.000047]: Adding error message: There is a problem in the timthumb code. Message: Please report this error at <a href='http://code.google.com/p/timthumb/issues/list'>timthumb's bug tracking page</a>: localImage not set after verifying it earlier in the code.
+[24-Jan-2018 11:29:53 UTC] TimThumb Debug line 1144 [0.000125 : 0.000000]: Starting new request from 182.64.32.244 to //select2winbackend//images//s_img_new.php?image=http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg&width=100&height=100&zc=1
+[24-Jan-2018 11:29:53 UTC] TimThumb Debug line 1144 [0.000319 : 0.000180]: Doc root is: /home/wwwdemoimg/public_html
+[24-Jan-2018 11:29:53 UTC] TimThumb Debug line 1144 [0.000525 : 0.000201]: Salt is: 1516791707-4343970
+[24-Jan-2018 11:29:53 UTC] TimThumb Debug line 1144 [0.000766 : 0.000236]: cleanCache() called
+[24-Jan-2018 11:29:53 UTC] TimThumb Debug line 1144 [0.000982 : 0.000214]: Cache was cleaned less than 86400 seconds ago so no cleaning needed.
+[24-Jan-2018 11:29:53 UTC] TimThumb Debug line 1144 [0.001288 : 0.000304]: Trying server cache
+[24-Jan-2018 11:29:53 UTC] TimThumb Debug line 1144 [0.001345 : 0.000050]: Got request for internal image. Starting serveInternalImage()
+[24-Jan-2018 11:29:53 UTC] TimThumb Debug line 1144 [0.001395 : 0.000047]: Local image path is 
+[24-Jan-2018 11:29:53 UTC] TimThumb Debug line 1144 [0.001441 : 0.000044]: Adding error message: There is a problem in the timthumb code. Message: Please report this error at <a href='http://code.google.com/p/timthumb/issues/list'>timthumb's bug tracking page</a>: localImage not set after verifying it earlier in the code.
+[24-Jan-2018 11:30:32 UTC] TimThumb Debug line 1144 [0.000102 : 0.000000]: Starting new request from 182.64.32.244 to //select2winbackend//images//s_img_new.php?image=http:\/\/demoimg.com\/select2winbackend\/\/uploads\/sekect2win-user-496612.jpg&width=100&height=100&zc=1
+[24-Jan-2018 11:30:32 UTC] TimThumb Debug line 1144 [0.000272 : 0.000163]: Doc root is: /home/wwwdemoimg/public_html
+[24-Jan-2018 11:30:32 UTC] TimThumb Debug line 1144 [0.000445 : 0.000168]: Salt is: 1516791707-4343970
+[24-Jan-2018 11:30:32 UTC] TimThumb Debug line 1144 [0.000628 : 0.000179]: cleanCache() called
+[24-Jan-2018 11:30:32 UTC] TimThumb Debug line 1144 [0.000831 : 0.000199]: Cache was cleaned less than 86400 seconds ago so no cleaning needed.
+[24-Jan-2018 11:30:32 UTC] TimThumb Debug line 1144 [0.001139 : 0.000306]: Trying server cache
+[24-Jan-2018 11:30:32 UTC] TimThumb Debug line 1144 [0.001196 : 0.000052]: Got request for internal image. Starting serveInternalImage()
+[24-Jan-2018 11:30:32 UTC] TimThumb Debug line 1144 [0.001241 : 0.000039]: Local image path is 
+[24-Jan-2018 11:30:32 UTC] TimThumb Debug line 1144 [0.001285 : 0.000042]: Adding error message: There is a problem in the timthumb code. Message: Please report this error at <a href='http://code.google.com/p/timthumb/issues/list'>timthumb's bug tracking page</a>: localImage not set after verifying it earlier in the code.
